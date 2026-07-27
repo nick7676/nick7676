@@ -1,6 +1,6 @@
 # Hi, welcome to my profile ![Profile Views](https://komarev.com/ghpvc/?username=nick7676&style=flat-square&color=blue)
 
-💬 Frontend developer | Fullstack
+💬 Fullstack
 
 ---
 
