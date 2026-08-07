@@ -24,3 +24,5 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Commander.js](https://img.shields.io/badge/Commander.js-F7DF1E?style=for-the-badge&logo=nodedotjs&logoColor=black)
 ---
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=nick7676&layout=compact&langs_count=10&theme=transparent)](https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&layout=compact&langs_count=10&theme=transparent)
