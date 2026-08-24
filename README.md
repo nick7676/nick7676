@@ -1,4 +1,4 @@
-# Hi, welcome to my profile! ![Profile Views](https://komarev.com/ghpvc/?username=nick7676&style=flat-square&color=blue)
+# Hi ![Profile Views](https://komarev.com/ghpvc/?username=nick7676&style=flat-square&color=blue)
 
 💬 Fullstack
 
